@@ -1,0 +1,67 @@
+/node_modules
+/.en# =========================
+# Node modules
+# =========================
+node_modules/
+*/node_modules/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Build folders
+# =========================
+dist/
+build/
+
+# =========================
+# Cache
+# =========================
+.cache/
+.parcel-cache/
+
+# =========================
+# Coverage
+# =========================
+coverage/
+
+# =========================
+# VS Code / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+*.swp
+
+# =========================
+# Package lock (optional)
+# =========================
+# Uncomment if you don’t want to track lock files
+# package-lock.json
+# yarn.lockv
